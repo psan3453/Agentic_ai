@@ -1,0 +1,5 @@
+My name is Pratik Sriramwar. I'm a B.Tech student at Indian Institute of Information Technology Nagpur, and an aspiring machine learning engineer and full-stack developer. I'm from India, currently focused on building strong skills in AI, data science, and modern web technologies.
+
+I enjoy working on real-world tech problems, especially in machine learning, computer vision, and developing scalable web applications. I'm particularly interested in creating impactful projects like intelligent systems, dashboards, and platforms that solve practical problems.
+
+Outside of tech, I like exploring creative ideas for content and building things that have the potential to grow into meaningful projects or businesses.
